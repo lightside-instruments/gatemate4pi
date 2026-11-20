@@ -1,12 +1,23 @@
-Assuming you are running on a Raspberry Pi 2-4 or Zero (tested with bullseye):
+ice4pi LED rotation example
 
-1. Install all necessary packages to synthesize rot.v and build bit image (rot.bin) for the ice4pi:
+1. Install Yosys with synth_gatemate, nextpnr-himbaechel with CCGM1A1
+   support, and gmpack. The Cologne Chip GateMate toolchain includes them.
+   Put them on PATH and run:
 
- sudo apt-get install yosys fpga-icestorm arachne-pnr flashrom
- make
+   make
 
-2. Make sure your Pi has SPI enabled (e.g. use raspi-config)
+   The build produces rot.bit, a single-SPI boot image. It can also be
+   built on another machine and copied to the Raspberry Pi.
 
-3. Load the rot.bin file to the shield:
+2. On the Raspberry Pi, enable SPI0 using raspi-config. Make sure the
+   pinctrl command is installed and install flashrom with linux_spi support:
 
- sudo make load
+   sudo apt install flashrom
+
+3. With ice4pi attached, write the SPI flash and check FPGA boot:
+
+   sudo ./ice4pi_prog rot.bit
+
+   If the FPGA tools are installed on the Pi, sudo make load also builds
+   and programs the image. GPIO24 selects programming or boot, while GPIO25
+   reports configuration done. The example rotates D1 to D4 and lights D5.

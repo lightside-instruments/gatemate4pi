@@ -1,24 +1,70 @@
 #!/bin/bash
+set -euo pipefail
 
-dtparam spi=on
-gpioset -t0 GPIO24=1
+fail() {
+    echo "$*" >&2
+    exit 1
+}
+
+if (( $# != 1 )); then
+    fail "Usage: $0 bitstream.bit"
+fi
+
+bitstream=$1
+flash_size=$((4 * 1024 * 1024))
+spi_device=/dev/spidev0.0
+
+[[ -f "$bitstream" && -r "$bitstream" ]] || fail "Cannot read bitstream: $bitstream"
+size=$(stat -c %s -- "$bitstream")
+(( size > 0 && size <= flash_size )) || fail "Bitstream must be between 1 byte and 4 MiB."
+command -v pinctrl >/dev/null || fail "Install the Raspberry Pi pinctrl utility."
+command -v flashrom >/dev/null || fail "Install flashrom with linux_spi support."
+[[ -c "$spi_device" ]] || fail "Enable SPI0 on the Raspberry Pi to expose $spi_device."
+
+exec 9>/run/lock/ice4pi.lock
+flock -n 9 || fail "Another ice4pi programming operation is in progress."
+
+image=$(mktemp)
+program_asserted=0
+cleanup() {
+    local status=$?
+    if (( program_asserted )); then
+        pinctrl set 24 ip pn || {
+            echo "Could not release GPIO24. Set it to input with no pull to exit programming mode." >&2
+            status=1
+        }
+    fi
+    rm -f -- "$image"
+    exit "$status"
+}
+trap cleanup EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+
+# Put the packed bitstream at flash offset zero and leave the unused bytes erased.
+dd if=/dev/zero bs=1M count=4 status=none | LC_ALL=C tr '\000' '\377' > "$image"
+dd if="$bitstream" of="$image" conv=notrunc status=none
+
+# GPIO24 low holds the FPGA in reset and gives Pi SPI0 access to the flash.
+pinctrl set 25 ip pn
+program_asserted=1
+pinctrl set 24 op dl
 sleep 0.1
-gpioset -t0 GPIO24=0
+[[ $(pinctrl lev 25) == 0 ]] || fail "CFG_DONE did not go low in reset. Check the board before programming."
 
-tr '\0' '\377' < /dev/zero | dd bs=1M count=4 of=image iflag=fullblock
-dd if=${1} conv=notrunc of=image
-flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=20000 -w image
-#workaround first time fails after initial programming
-#flashrom -p linux_spi:dev=/dev/spidev0.0,spispeed=20000 -w image
-dtparam spi=off
-gpioset -t0 GPIO24=1
-#gpioget GPIO24
+# flashrom verifies the flash contents as part of the write.
+flashrom -p "linux_spi:dev=$spi_device,spispeed=10000" -w "$image"
 
-
-val='"GPIO25"=active'
-while [ "$val" == '"GPIO25"=active' ] ; do
-  val=`gpioget GPIO25`
-  echo $val
-  sleep 0.1
+# The board's pull-up releases reset and disconnects Pi SPI0 from the flash.
+pinctrl set 24 ip pn
+program_asserted=0
+for ((attempt = 0; attempt < 50; attempt++)); do
+    level=$(pinctrl lev 25)
+    if [[ "$level" == 1 ]]; then
+        echo "GateMate booted from SPI flash."
+        exit 0
+    fi
+    [[ "$level" == 0 ]] || fail "Could not read CFG_DONE on GPIO25."
+    sleep 0.1
 done
-dtparam spi=on
+fail "Flash verified, but CFG_DONE on GPIO25 stayed low after reset."

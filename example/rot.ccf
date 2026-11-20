@@ -1,0 +1,7 @@
+# U4 clock and U1 outputs to the LED buffer.
+Pin_in "clk" Loc = "IO_SB_A8"; # N14
+Pin_out "D1" Loc = "IO_SB_B3"; # M18
+Pin_out "D2" Loc = "IO_SB_A3"; # M17
+Pin_out "D3" Loc = "IO_SB_B8"; # N15
+Pin_out "D4" Loc = "IO_SB_B2"; # P18
+Pin_out "D5" Loc = "IO_SB_B1"; # R18

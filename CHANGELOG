@@ -1,4 +1,8 @@
-ice4pi (2.4.6) UNRELEASED; urgency=medium
+gatemate4pi (0.1) trixie
+
+  * Ported the ice4pi Raspberry Pi FPGA board and LED example to GateMate CCGM1A1.
+
+ice4pi (2.4.6) trixie; urgency=medium
 
   * Updated to KiCAD 9
 

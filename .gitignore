@@ -1,0 +1,7 @@
+*-backups/
+*.kicad_prl
+~*.lck
+fp-info-cache
+/example/rot.json
+/example/rot.config
+/example/rot.bit

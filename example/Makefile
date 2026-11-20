@@ -1,12 +1,21 @@
-rot.bin: rot.v rot.pcf
-	yosys -q -p "synth_ice40 -blif rot.blif" rot.v
-	arachne-pnr -p rot.pcf rot.blif -o rot.txt
-	icebox_explain rot.txt > rot.ex
-	icepack rot.txt rot.bin
+YOSYS ?= yosys
+NEXTPNR ?= nextpnr-himbaechel
+GMPACK ?= gmpack
 
-load: rot.bin
-	./ice4pi_prog rot.bin
-#	iceprog rot.bin
+.DELETE_ON_ERROR:
+.PHONY: load clean
+
+rot.bit: rot.config Makefile
+	$(GMPACK) --spimode single $< $@
+
+rot.config: rot.json rot.ccf Makefile
+	$(NEXTPNR) --device CCGM1A1 --json $< -o ccf=rot.ccf -o out=$@ -o fpga_mode=speed --freq 12 --router router2
+
+rot.json: rot.v Makefile
+	$(YOSYS) -q -p "synth_gatemate -luttree -top top -json $@" $<
+
+load: rot.bit
+	./ice4pi_prog rot.bit
 
 clean:
-	rm -f rot.blif rot.txt rot.ex rot.bin
+	rm -f rot.json rot.config rot.bit

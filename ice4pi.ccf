@@ -1,0 +1,59 @@
+# ice4pi GateMate CCGM1A1 board pin assignments.
+# Select the ports used by your top level design.
+
+# 12 MHz oscillator and five LEDs
+Pin_in "clk" Loc = "IO_SB_A8"; # N14
+Pin_out "D1" Loc = "IO_SB_B3"; # M18
+Pin_out "D2" Loc = "IO_SB_A3"; # M17
+Pin_out "D3" Loc = "IO_SB_B8"; # N15
+Pin_out "D4" Loc = "IO_SB_B2"; # P18
+Pin_out "D5" Loc = "IO_SB_B1"; # R18
+
+# Pmod I/O, matching the IO1 through IO8 silkscreen.
+Pin_inout "P1" Loc = "IO_EA_A7"; # G18
+Pin_inout "P2" Loc = "IO_EA_B7"; # G17
+Pin_inout "P3" Loc = "IO_EA_A6"; # H16
+Pin_inout "P4" Loc = "IO_EA_B6"; # H15
+Pin_inout "P5" Loc = "IO_EA_A4"; # J18
+Pin_inout "P6" Loc = "IO_EA_B4"; # J17
+Pin_inout "P7" Loc = "IO_EA_A2"; # K18
+Pin_inout "P8" Loc = "IO_EA_B2"; # K17
+
+# Raspberry Pi 40-pin header. R numbers are physical pin numbers.
+# Pin 18 selects flash programming. Pin 22 reports configuration done.
+Pin_inout "R3" Loc = "IO_NA_A0"; # A3
+Pin_inout "R5" Loc = "IO_NA_B0"; # B3
+Pin_inout "R7" Loc = "IO_NA_A1"; # A4
+Pin_inout "R8" Loc = "IO_NA_B1"; # B4
+Pin_inout "R10" Loc = "IO_NA_A4"; # A6
+Pin_inout "R11" Loc = "IO_NA_B4"; # B6
+Pin_inout "R12" Loc = "IO_NA_A7"; # A8
+Pin_inout "R13" Loc = "IO_NA_B7"; # B8
+Pin_inout "R15" Loc = "IO_NB_B0"; # A9
+Pin_inout "R16" Loc = "IO_NB_A0"; # B9
+Pin_inout "R19" Loc = "IO_EB_A0"; # F18
+Pin_inout "R21" Loc = "IO_EB_B0"; # F17
+Pin_inout "R23" Loc = "IO_EB_A1"; # F16
+Pin_inout "R24" Loc = "IO_EB_B1"; # F15
+Pin_inout "R26" Loc = "IO_NB_B2"; # A11
+Pin_inout "R27" Loc = "IO_NB_A2"; # B11
+Pin_inout "R28" Loc = "IO_NB_B4"; # A12
+Pin_inout "R29" Loc = "IO_NB_A4"; # B12
+Pin_inout "R31" Loc = "IO_NB_B7"; # A14
+Pin_inout "R32" Loc = "IO_NB_A7"; # B14
+Pin_inout "R33" Loc = "IO_EB_B8"; # A15
+Pin_inout "R35" Loc = "IO_EB_A8"; # B15
+Pin_inout "R36" Loc = "IO_EB_B5"; # A17
+Pin_inout "R37" Loc = "IO_EB_A5"; # B17
+Pin_inout "R38" Loc = "IO_EB_A4"; # C18
+Pin_inout "R40" Loc = "IO_EB_A2"; # D18
+
+# 2.5 V management GPIO on the SerDes flex connector.
+Pin_out "SFP_TX_DISABLE" Loc = "IO_WB_A0"; # N1
+Pin_in "SFP_MOD_ABS" Loc = "IO_WB_B0"; # N2
+Pin_inout "SFP_SDA" Loc = "IO_WB_A3"; # L1
+Pin_inout "SFP_SCL" Loc = "IO_WB_B3"; # L2
+Pin_in "SFP_TX_FAULT" Loc = "IO_WB_A2"; # L3
+Pin_in "SFP_RX_LOS" Loc = "IO_WB_B2"; # L4
+Pin_out "SFP_RS0" Loc = "IO_SB_A0"; # U17
+Pin_out "SFP_RS1" Loc = "IO_SB_B0"; # U18
