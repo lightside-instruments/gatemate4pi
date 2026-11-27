@@ -1,6 +1,17 @@
+gatemate4pi (0.2) trixie
+
+  * Routed the GateMate CCGM1A1 PCB, including Raspberry Pi and PMOD I/O,
+    LEDs, flash programming, and JTAG.
+  * Added a two-pin JTAG boot override header powered by the 2.5 V rail.
+  * Updated the BOM
+  * Placed the first production order.
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Fri, 27 Nov 2026 19:28:21 +0100
+
 gatemate4pi (0.1) trixie
 
   * Ported the ice4pi Raspberry Pi FPGA board and LED example to GateMate CCGM1A1.
+  * No routing yet
 
 ice4pi (2.4.6) trixie; urgency=medium
 

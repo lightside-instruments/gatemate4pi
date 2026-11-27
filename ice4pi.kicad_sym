@@ -498,7 +498,7 @@
 			)
 		)
 	)
-	(symbol "TXU0304PW"
+	(symbol "TXU0304BQAR"
 		(pin_names
 			(offset 0.762)
 		)
@@ -512,7 +512,7 @@
 				)
 			)
 		)
-		(property "Value" "TXU0304PW"
+		(property "Value" "TXU0304BQAR"
 			(at 0 12.065 0)
 			(effects
 				(font
@@ -520,7 +520,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+		(property "Footprint" "ice4pi:Texas_BQA0014A_WQFN-14-1EP_2.5x3mm_P0.5mm"
 			(at 0 0 0)
 			(effects
 				(font
@@ -538,7 +538,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "TXU0304PW_0_1"
+		(symbol "TXU0304BQAR_0_1"
 			(rectangle
 				(start -12.7 11.43)
 				(end 12.7 -11.43)
@@ -551,7 +551,7 @@
 				)
 			)
 		)
-		(symbol "TXU0304PW_1_1"
+		(symbol "TXU0304BQAR_1_1"
 			(pin input line
 				(at -15.24 8.89 0)
 				(length 2.54)
@@ -786,6 +786,25 @@
 					)
 				)
 			)
+			(pin passive line
+				(at 15.24 -3.81 180)
+				(length 2.54)
+				(hide yes)
+				(name "EP"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+				(number "15"
+					(effects
+						(font
+							(size 1.016 1.016)
+						)
+					)
+				)
+			)
 			(pin no_connect line
 				(at 15.24 -6.35 180)
 				(length 2.54)
@@ -806,7 +825,7 @@
 			)
 		)
 	)
-	(symbol "SN74LVC1G34DBVR"
+	(symbol "SN74LVC1G34DRLR"
 		(pin_names
 			(offset 0.762)
 		)
@@ -820,7 +839,7 @@
 				)
 			)
 		)
-		(property "Value" "SN74LVC1G34DBVR"
+		(property "Value" "SN74LVC1G34DRLR"
 			(at 0 10.795 0)
 			(effects
 				(font
@@ -828,7 +847,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-553"
 			(at 0 0 0)
 			(effects
 				(font
@@ -846,7 +865,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "SN74LVC1G34DBVR_0_1"
+		(symbol "SN74LVC1G34DRLR_0_1"
 			(rectangle
 				(start -7.62 7.62)
 				(end 7.62 -7.62)
@@ -859,7 +878,7 @@
 				)
 			)
 		)
-		(symbol "SN74LVC1G34DBVR_1_1"
+		(symbol "SN74LVC1G34DRLR_1_1"
 			(pin free line
 				(at -10.16 -5.08 0)
 				(length 2.54)
@@ -2582,7 +2601,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "TXS0108EDGS"
+	(symbol "TXS0108ERKSR"
 		(exclude_from_sim no)
 		(in_bom yes)
 		(on_board yes)
@@ -2594,7 +2613,7 @@
 				)
 			)
 		)
-		(property "Value" "TXS0108EDGS"
+		(property "Value" "TXS0108ERKSR"
 			(at 3.81 16.51 0)
 			(effects
 				(font
@@ -2603,7 +2622,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SO:Texas_DGS0020A_TSSOP-20_3x5.1mm_P0.5mm"
+		(property "Footprint" "ice4pi:Texas_RKS0020A_VQFN-20-1EP_2.5x4.5mm_P0.5mm"
 			(at 0 -19.05 0)
 			(effects
 				(font
@@ -2621,7 +2640,7 @@
 				(hide yes)
 			)
 		)
-		(property "Description" "Bidirectional  level-shifting voltage translator, TSSOP-20"
+		(property "Description" "Bidirectional level-shifting voltage translator, RKS VQFN-20"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2639,7 +2658,7 @@
 				(hide yes)
 			)
 		)
-		(property "ki_fp_filters" "*SSOP*4.4x6.5mm*P0.65mm*"
+		(property "ki_fp_filters" "*RKS0020A*"
 			(at 0 0 0)
 			(effects
 				(font
@@ -2648,7 +2667,7 @@
 				(hide yes)
 			)
 		)
-		(symbol "TXS0108EDGS_0_1"
+		(symbol "TXS0108ERKSR_0_1"
 			(rectangle
 				(start -7.62 15.24)
 				(end 7.62 -15.24)
@@ -2661,7 +2680,7 @@
 				)
 			)
 		)
-		(symbol "TXS0108EDGS_1_1"
+		(symbol "TXS0108ERKSR_1_1"
 			(pin input line
 				(at -10.16 10.16 0)
 				(length 2.54)
@@ -3440,5 +3459,195 @@
 				)
 			)
 		)
+	)
+	(symbol "TPS62A02ADRLR"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -7.62 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TPS62A02ADRLR"
+			(at 2.54 6.35 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-563"
+			(at 0 -22.86 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps62a02.pdf"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "2 A synchronous step-down converter, forced PWM, open-drain power good"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "2A Buck DC/DC"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TSOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TPS62A02ADRLR_0_1"
+			(rectangle
+				(start -7.62 5.08)
+				(end 7.62 -5.08)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "TPS62A02ADRLR_1_1"
+			(pin power_in line
+				(at -10.16 2.54 0)
+				(length 2.54)
+				(name "VIN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -10.16 -2.54 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -7.62 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 10.16 2.54 180)
+				(length 2.54)
+				(name "SW"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin open_collector line
+				(at 10.16 0 180)
+				(length 2.54)
+				(name "PG"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 10.16 -2.54 180)
+				(length 2.54)
+				(name "FB"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
 	)
 )

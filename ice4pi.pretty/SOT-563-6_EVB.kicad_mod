@@ -1,0 +1,304 @@
+(footprint "SOT-563-6_EVB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "SOT563-6; https://www.ti.com/lit/ds/symlink/tps62a02a.pdf?ts=1709667174890&ref_url=https%253A%252F%252Fwww.ti.com%252Fpower-management%252Fnon-isolated-dc-dc-switching-regulators%252Fstep-down-buck%252Fproducts.html")
+	(tags "SOT-563")
+	(property "Reference" "U15"
+		(at 0.4 -1.9 180)
+		(layer "F.SilkS")
+		(uuid "1f5e3eea-3e7d-4c1c-883e-256b90ce52ae")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+	)
+	(property "Value" "TPS62A02ADRLR(SOT-563-6)"
+		(at 0 2 180)
+		(layer "F.Fab")
+		(uuid "5cffd8e6-e9b6-4623-8aa7-9a8be45dbc16")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "38556e13-0ded-4ae9-97b4-68bef1410aee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" " 2-A High-Efficiency Synchronous Buck Converters in a SOT563 Package"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "62d2a8c3-3f29-4fbe-97b8-d78bac34c321")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Note" "PB-Free"
+		(at 355.2 225.8 180)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fd0af600-8f2e-46e5-b530-821b94b3db27")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(solder_mask_margin 0.0508)
+	(attr smd)
+	(fp_line
+		(start -0.65 -0.900001)
+		(end 0.65 -0.900001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "34511819-b9db-4dbd-9750-dd72a475e950")
+	)
+	(fp_line
+		(start 0.9 0.9)
+		(end -0.65 0.900001)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3bac412b-0d56-41d3-b2e0-de4fd43aecb1")
+	)
+	(fp_line
+		(start -1.35 -1.1)
+		(end -1.35 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "f98a6ed4-76a6-435b-8c66-8d887f49c10c")
+	)
+	(fp_line
+		(start -1.35 -1.1)
+		(end 1.35 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "d939f387-0f8d-4c28-a5d1-0fbee9a547dc")
+	)
+	(fp_line
+		(start 1.35 1.1)
+		(end -1.35 1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "e2fe998d-69d0-4400-8621-80d9848511f1")
+	)
+	(fp_line
+		(start 1.35 1.1)
+		(end 1.35 -1.1)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "65a6a3c6-e705-4868-bf39-9cc7f40dfef1")
+	)
+	(fp_line
+		(start -0.85 0.85)
+		(end 0.85 -0.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "92539cf4-ad05-4af5-86e9-b044bb423274")
+	)
+	(fp_line
+		(start -0.65 -0.85)
+		(end -0.65 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f996a8df-678c-4c40-849b-7c4632b28519")
+	)
+	(fp_line
+		(start -0.65 0.85)
+		(end 0.45 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d93c6048-84ea-4838-93b7-2e093e62f258")
+	)
+	(fp_line
+		(start 0.65 -0.85)
+		(end -0.65 -0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "a6f12a40-bab6-4714-8734-ca1a259f99c4")
+	)
+	(fp_line
+		(start 0.65 0.65)
+		(end 0.45 0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0dcacd8e-f484-424e-a7c0-c26319f6ef1c")
+	)
+	(fp_line
+		(start 0.65 0.65)
+		(end 0.65 -0.85)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "4d27160d-2d89-4a1b-ab78-9a2612e51c0b")
+	)
+	(fp_line
+		(start 0.85 0.85)
+		(end -0.85 -0.85)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4e30cb59-7d5e-4659-9f0f-c2d8c92a4c2b")
+	)
+	(fp_poly
+		(pts
+			(xy 0.85 0.85) (xy -0.85 0.85) (xy -0.85 -0.85) (xy 0.85 -0.85)
+		)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "1f82384b-0d13-402c-b2b8-addd3184ae11")
+	)
+	(fp_text user "o"
+		(at 1.2 1.1 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "de0684fc-5aff-45ea-8aa2-e09c80dd3d53")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+	)
+	(pad "" smd rect
+		(at -0.775 -0.5 180)
+		(size 0.75 0.23)
+		(layers "F.Paste")
+		(uuid "d1550597-c11a-4828-997f-b8f60da145f5")
+	)
+	(pad "" smd rect
+		(at -0.775 0 180)
+		(size 0.75 0.23)
+		(layers "F.Paste")
+		(uuid "2713f06e-a57c-4fa7-9313-b124531009c0")
+	)
+	(pad "" smd rect
+		(at -0.775 0.5 180)
+		(size 0.75 0.23)
+		(layers "F.Paste")
+		(uuid "f6b018a9-c6a1-472f-90eb-03140927da5d")
+	)
+	(pad "" smd rect
+		(at 0.775 -0.5 180)
+		(size 0.75 0.23)
+		(layers "F.Paste")
+		(uuid "a0a2fad7-7f76-4f76-82f1-a3dbfe9b615e")
+	)
+	(pad "" smd rect
+		(at 0.775 0 180)
+		(size 0.75 0.23)
+		(layers "F.Paste")
+		(uuid "1ec4e289-c2c6-434b-a3ff-0e1887d56b1e")
+	)
+	(pad "" smd rect
+		(at 0.775 0.5 180)
+		(size 0.75 0.23)
+		(layers "F.Paste")
+		(uuid "23a739a1-127e-4d62-96c5-0f62c7a9253b")
+	)
+	(pad "1" smd rect
+		(at 0.75 0.5 180)
+		(size 0.7 0.25)
+		(layers "F.Cu" "F.Mask")
+		(uuid "81db5a65-5d55-4cc6-ba30-8cdce9e76500")
+	)
+	(pad "2" smd rect
+		(at 0.75 0 180)
+		(size 0.7 0.25)
+		(layers "F.Cu" "F.Mask")
+		(uuid "56d0d325-c96c-4ce6-8598-3fb18c16325b")
+	)
+	(pad "3" smd rect
+		(at 0.75 -0.5 180)
+		(size 0.7 0.25)
+		(layers "F.Cu" "F.Mask")
+		(uuid "23e72943-0b50-4b5c-a77b-bed3cb57ed76")
+	)
+	(pad "4" smd rect
+		(at -0.75 -0.5 180)
+		(size 0.7 0.25)
+		(layers "F.Cu" "F.Mask")
+		(uuid "36f08ed8-2dae-47e4-a524-b41ec11b5ce6")
+	)
+	(pad "5" smd rect
+		(at -0.75 0 180)
+		(size 0.7 0.25)
+		(layers "F.Cu" "F.Mask")
+		(uuid "371b76c0-7132-4482-83a2-8328bdfae484")
+	)
+	(pad "6" smd rect
+		(at -0.75 0.5 180)
+		(size 0.7 0.25)
+		(layers "F.Cu" "F.Mask")
+		(uuid "43460165-70a1-4b1a-9716-6fc5d36408d7")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Package_TO_SOT_SMD.3dshapes/SOT-563.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+)

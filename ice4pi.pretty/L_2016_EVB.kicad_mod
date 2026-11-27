@@ -1,0 +1,198 @@
+(footprint "L_2016_EVB"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Inductor SMD 201610, machine soldering")
+	(tags "Inductor 2016")
+	(property "Reference" "L7"
+		(at -2.86 -1.156 90)
+		(layer "F.SilkS")
+		(uuid "be45a896-d6ff-44d3-ba9d-a863bada35f1")
+		(effects
+			(font
+				(size 1.016 1.016)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Value" "1.0uH/4.2A/DCR=35mR/20%/2.00x1.60x1.00mm/L2016(PIM201610-1R0MTS00)"
+		(at 0 2 0)
+		(layer "F.Fab")
+		(uuid "140c3b1c-dad1-4ffb-9419-1a5cc0ba9e63")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "16e2b81a-ff8e-4daf-9450-4b1e90ed7e2a")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "ef9649f3-65d5-4b76-a3e6-c18c046e2c34")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fieldname 1" "Value 1"
+		(at 284.3 -66.5 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "26bc8e36-601b-431c-8d07-4e525cb692a4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fieldname2" "Value2"
+		(at 284.3 -66.5 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "0817dd8a-2c5d-4af4-9c52-8a2bf77632f4")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Fieldname3" "Value3"
+		(at 284.3 -66.5 270)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7b58c04a-b7cf-434e-8203-8ec31167df97")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -0.05 -0.8)
+		(end 0.05 -0.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70e3497e-fff4-47f7-8fb6-af7278741559")
+	)
+	(fp_line
+		(start -0.05 0.8)
+		(end 0.05 0.8)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3e2031d5-b056-4844-8fd8-2b322b40c7e6")
+	)
+	(fp_rect
+		(start -1.25 -1)
+		(end 1.25 1)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "ea8a72b6-449e-40bc-bb68-ba714cd65bea")
+	)
+	(fp_line
+		(start -1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "554215c8-2971-4a54-ad1f-7c83c4f32d73")
+	)
+	(fp_line
+		(start 1 -0.8)
+		(end -1 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "44437ed1-7d9e-48aa-81fb-fcef3976d4d8")
+	)
+	(fp_rect
+		(start -1 -0.8)
+		(end 1 0.8)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "049614cc-654c-4688-a6ff-4370461f776e")
+	)
+	(fp_text user "PB-Free"
+		(at 0 0 0)
+		(layer "Cmts.User")
+		(uuid "8b870851-57fb-4ccd-b354-0b0500007c7d")
+		(effects
+			(font
+				(size 0.3 0.3)
+				(thickness 0.075)
+			)
+		)
+	)
+	(pad "" smd rect
+		(at -0.7 0)
+		(size 1.1 2)
+		(layers "F.Paste")
+		(solder_mask_margin 0.0508)
+		(uuid "350d9f5d-8306-48f0-b5e3-18d021220c15")
+	)
+	(pad "" smd rect
+		(at 0.7 0)
+		(size 1.1 2)
+		(layers "F.Paste")
+		(solder_mask_margin 0.0508)
+		(uuid "9970358f-20e2-46f6-b30b-bb2cb6b29350")
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.9 1.8)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.0508)
+		(uuid "db8c3c07-7beb-4998-a445-4fb4f851d223")
+	)
+	(pad "2" smd rect
+		(at 0.7 0)
+		(size 0.9 1.8)
+		(layers "F.Cu" "F.Mask")
+		(solder_mask_margin 0.0508)
+		(uuid "a2592c70-9f88-41f9-a0c8-e71b1c9ad1e0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_Cenker_CKCS201610.step"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
+)

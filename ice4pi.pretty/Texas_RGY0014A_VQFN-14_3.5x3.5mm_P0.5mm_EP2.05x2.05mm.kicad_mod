@@ -36,4 +36,9 @@
 	(pad "" smd roundrect (at -0.56 0.56) (size 0.92 0.92) (layers "F.Paste") (roundrect_rratio 0.054348))
 	(pad "" smd roundrect (at 0.56 -0.56) (size 0.92 0.92) (layers "F.Paste") (roundrect_rratio 0.054348))
 	(pad "" smd roundrect (at 0.56 0.56) (size 0.92 0.92) (layers "F.Paste") (roundrect_rratio 0.054348))
+	(model "${KICAD9_3DMODEL_DIR}/Package_DFN_QFN.3dshapes/Texas_RGY0014A_VQFN-14_3.5x3.5mm_P0.5mm_EP2.05x2.05mm.wrl"
+		(offset (xyz 0 0 0))
+		(scale (xyz 1 1 1))
+		(rotate (xyz 0 0 0))
+	)
 )
