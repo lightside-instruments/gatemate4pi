@@ -1,3 +1,11 @@
+gatemate4pi (0.3) trixie
+
+  * Add an A1-only U16 ground link and free the other second-SerDes balls for optional A2 assembly.
+  * Add JTAG pin names and IC and inductor references to the silkscreen.
+  * Align the stackable Raspberry Pi connector 3D model with its pads.
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Fri, 11 Dec 2026 14:38:02 +0100
+
 gatemate4pi (0.2) trixie
 
   * Routed the GateMate CCGM1A1 PCB, including Raspberry Pi and PMOD I/O,

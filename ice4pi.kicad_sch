@@ -6,6 +6,7 @@
 	(paper "User" 594 540)
 	(title_block
 		(title "gatemate4pi")
+		(rev "0.3")
 		(company "Lightside Instruments AS")
 	)
 	(lib_symbols
@@ -1909,7 +1910,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "FPGA_CologneChip_GateMate:CCGM1A1"
+		(symbol "ice4pi:CCGM1A1"
 			(exclude_from_sim no)
 			(in_bom yes)
 			(on_board yes)
@@ -7273,10 +7274,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -15.24 90)
+					(at 13.97 7.62 180)
 					(length 3.81)
-					(hide yes)
-					(name "GND"
+					(name "SER1_RX_P"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7311,10 +7311,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -15.24 90)
+					(at 13.97 -5.08 180)
 					(length 3.81)
-					(hide yes)
-					(name "GND"
+					(name "SER1_TX_P"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7349,10 +7348,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -15.24 90)
+					(at 13.97 3.81 180)
 					(length 3.81)
-					(hide yes)
-					(name "GND"
+					(name "SER1_RX_N"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -7368,10 +7366,9 @@
 					)
 				)
 				(pin passive line
-					(at 0 -15.24 90)
+					(at 13.97 0 180)
 					(length 3.81)
-					(hide yes)
-					(name "GND"
+					(name "SER1_TX_N"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -23764,7 +23761,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 190.5 68.58 0)
 		(unit 3)
 		(exclude_from_sim no)
@@ -33418,7 +33415,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 508 137.16 0)
 		(unit 1)
 		(exclude_from_sim no)
@@ -35610,7 +35607,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 83.82 67.31 0)
 		(unit 2)
 		(exclude_from_sim no)
@@ -37095,7 +37092,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 368.3 68.58 0)
 		(unit 5)
 		(exclude_from_sim no)
@@ -39822,7 +39819,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 406.4 137.16 0)
 		(unit 7)
 		(exclude_from_sim no)
@@ -41061,7 +41058,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 350.52 137.16 0)
 		(unit 8)
 		(exclude_from_sim no)
@@ -43405,7 +43402,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 279.4 68.58 0)
 		(unit 4)
 		(exclude_from_sim no)
@@ -45187,7 +45184,7 @@
 		)
 	)
 	(symbol
-		(lib_id "FPGA_CologneChip_GateMate:CCGM1A1")
+		(lib_id "ice4pi:CCGM1A1")
 		(at 457.2 68.58 0)
 		(unit 6)
 		(exclude_from_sim no)
@@ -48093,4 +48090,45 @@
 	(label "+2V5" (at 502.92 271.78 0) (effects (font (size 1.016 1.016)) (justify left bottom)) (uuid "d60ebc8a-82c6-4e60-bf26-211d7bced18c"))
 	(wire (pts (xy 497.84 269.24) (xy 497.84 274.32)) (stroke (width 0) (type default)) (uuid "7b8629e2-7789-442d-a144-0054bc0e49c9"))
 	(wire (pts (xy 497.84 274.32) (xy 510.54 274.32)) (stroke (width 0) (type default)) (uuid "62d7836b-ca47-44a8-a462-152ba0a16917"))
+	(no_connect (at 420.37 129.54) (uuid "1a16cd2a-becb-4381-8002-0b5d25e89d41"))
+	(no_connect (at 420.37 133.35) (uuid "9ee73555-6dd8-4ca9-bf19-f687edf8605b"))
+	(no_connect (at 420.37 137.16) (uuid "ac79eb48-303c-462a-bab9-a95c7e7a2b61"))
+	(wire (pts (xy 420.37 142.24) (xy 429.26 142.24)) (stroke (width 0) (type default)) (uuid "9dc5a354-0f2d-40e8-a5db-ac84faa2d900"))
+	(label "FPGA_U16" (at 429.26 142.24 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "570f4208-c956-4c96-bfe5-3ba2ff1b3ead"))
+	(symbol
+		(lib_id "Device:R")
+		(at 429.26 146.05 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "3101a6f7-0d83-4d31-a9aa-0b8e2575bc19")
+		(property "Reference" "R38" (at 433.07 144.78 0) (effects (font (size 1.27 1.27))))
+		(property "Value" "0R" (at 433.07 147.32 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 429.26 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 429.26 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Fit for CCGM1A1 only" (at 429.26 146.05 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "017bc034-2cb2-4f3e-976c-78c3b514b045"))
+		(pin "2" (uuid "bd51bbfa-3bc7-4e05-bf0d-696c172970d2"))
+		(instances (project "ice4pi" (path "/2477154e-6f87-4736-ab79-6a2fe7ca5080" (reference "R38") (unit 1))))
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 429.26 149.86 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "6de776de-4f34-4b99-b9c8-89fa371931a3")
+		(property "Reference" "#PWR0199" (at 429.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Value" "GND" (at 429.26 153.67 0) (effects (font (size 1.27 1.27))))
+		(property "Footprint" "" (at 429.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "" (at 429.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "" (at 429.26 149.86 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(pin "1" (uuid "7e34bc40-0be7-4b9c-b1b3-6dd87afafdef"))
+		(instances (project "ice4pi" (path "/2477154e-6f87-4736-ab79-6a2fe7ca5080" (reference "#PWR0199") (unit 1))))
+	)
+	(text "Fit R38 for A1 only" (at 438.15 152.4 0) (effects (font (size 1.27 1.27))) (uuid "606f9390-a579-49a2-93eb-fa112103c2f6"))
 )

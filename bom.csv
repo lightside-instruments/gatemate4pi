@@ -27,6 +27,7 @@
 "R20","1","","Resistor_SMD:R_0603_1608Metric","1R 1%","1%","","","","0603WAF100KT5E"
 "R21","1","","Resistor_SMD:R_0402_1005Metric","1.2k 1%","1%","","","","RC0402FR-071K2L"
 "R22","1","","Resistor_SMD:R_0402_1005Metric","1k 1%","1%","","","","RC0402FR-071KL"
+"R38","1","A1 only; do not populate for A2","Resistor_SMD:R_0402_1005Metric","0R","","","","",""
 "U1","1","","Package_BGA:BGA-324_15x15mm_Layout18x18_P0.8mm","CCGM1A1","","","","","CCGM1A1-BGA324"
 "U2","1","","Package_SO:SOIC-8_3.9x4.9mm_P1.27mm","W25Q32JVSNIQ","","","","","W25Q32JVSNIQ"
 "U3","1","","Package_TO_SOT_SMD:SOT-563","TPS62A02ADRLR","","","","","TPS62A02ADRLR"
