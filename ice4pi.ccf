@@ -21,9 +21,9 @@ Pin_inout "P8" Loc = "IO_WC_B6"; # D4
 
 # Raspberry Pi 40-pin header. R numbers are physical pin numbers.
 # Pin 18 selects flash programming. Pin 22 reports configuration done.
-Pin_inout "R3" Loc = "IO_WB_B1"; # M4
+Pin_inout "R3" Loc = "IO_WB_B4"; # K4
 Pin_inout "R5" Loc = "IO_WB_B2"; # L4
-Pin_inout "R7" Loc = "IO_WB_B4"; # K4
+Pin_inout "R7" Loc = "IO_WB_B1"; # M4
 Pin_inout "R8" Loc = "IO_WB_A1"; # M3
 Pin_inout "R10" Loc = "IO_WB_B0"; # N2
 Pin_inout "R11" Loc = "IO_WB_A0"; # N1
@@ -41,9 +41,19 @@ Pin_inout "R28" Loc = "IO_WC_A3"; # E1
 Pin_inout "R29" Loc = "IO_WC_A5"; # D1
 Pin_inout "R31" Loc = "IO_WC_A2"; # F3
 Pin_inout "R32" Loc = "IO_WC_B5"; # D2
-Pin_inout "R33" Loc = "IO_WC_B8"; # B2
+Pin_inout "R33" Loc = "IO_WC_A8"; # B1
 Pin_inout "R35" Loc = "IO_WC_A7"; # C3
 Pin_inout "R36" Loc = "IO_WC_A6"; # D3
 Pin_inout "R37" Loc = "IO_NA_B0"; # B3
 Pin_inout "R38" Loc = "IO_WC_A4"; # E3
-Pin_inout "R40" Loc = "IO_WC_A8"; # B1
+Pin_inout "R40" Loc = "IO_WC_B8"; # B2
+
+# SFP management GPIOs on the 2.5 V FPGA side of U201.
+Pin_in "SFP_TX_FAULT" Loc = "IO_SB_B2"; # P18
+Pin_out "SFP_TX_DISABLE" Loc = "IO_SB_B3"; # M18
+Pin_inout "SFP_SDA" Loc = "IO_EA_A2"; # K18
+Pin_inout "SFP_SCL" Loc = "IO_EA_A4"; # J18
+Pin_in "SFP_MOD_ABS" Loc = "IO_EA_A7"; # G18
+Pin_out "SFP_RS0" Loc = "IO_EB_A0"; # F18
+Pin_in "SFP_RX_LOS" Loc = "IO_EB_A2"; # D18
+Pin_out "SFP_RS1" Loc = "IO_EB_A4"; # C18

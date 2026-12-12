@@ -1,12 +1,6 @@
-gatemate4pi is an open hardware platform for FPGA development
-published by Lightside Instruments AS. This implementation
-uses the Cologne Chip GateMate CCGM1A1 FPGA.
+sfp4pi-gatemate is an open hardware FPGA development board
+from Lightside Instruments AS. It extends the gatemate4pi design
+with an SFP port
 
-The KiCad project is ice4pi.kicad_pro. The PCB contains
-component placement only and is unrouted. The board pin
-assignments are in ice4pi.ccf. See example/README for
-building and programming the LED example.
-
-The project is published by Lightside Instruments AS
-under TAPR Open Hardware License. Read the LICENSE file
-for details.
+This project is published by Lightside Instruments AS under the
+TAPR Open Hardware License. See LICENSE for details.

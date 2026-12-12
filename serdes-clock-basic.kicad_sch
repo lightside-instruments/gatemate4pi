@@ -1,0 +1,350 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "1de0104c-7c40-4561-af85-8f2d21968057")
+	(paper "A4")
+	(title_block (title "sfp4pi-gatemate SERDES reference clock - oscillator only") (rev "0.3-1"))
+	(lib_symbols
+		(symbol "ice4pi:AK5DAF1-100.0000T2"
+			(pin_names (offset 0.762))
+			(exclude_from_sim no) (in_bom yes) (on_board yes)
+			(property "Reference" "X" (at 0 13.97 0) (effects (font (size 1.27 1.27)) ))
+			(property "Value" "AK5DAF1-100.0000T2" (at 0 11.43 0) (effects (font (size 1.27 1.27)) ))
+			(property "Footprint" "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Datasheet" "https://abracon.com/datasheets/AK5.pdf" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(property "Description" "100 MHz 3.3 V LVDS crystal oscillator" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+			(symbol "AK5DAF1-100.0000T2_0_1"
+				(rectangle (start -12.7 8.89) (end 12.7 -8.89) (stroke (width 0.254) (type default)) (fill (type background))))
+			(symbol "AK5DAF1-100.0000T2_1_1"
+				(pin input line (at -17.78 1.27 0) (length 5.08) (name "OE" (effects (font (size 1.016 1.016)) )) (number "1" (effects (font (size 1.016 1.016)) )))
+				(pin no_connect line (at -17.78 -2.54 0) (length 5.08) (name "NC" (effects (font (size 1.016 1.016)) )) (number "2" (effects (font (size 1.016 1.016)) )))
+				(pin power_in line (at -17.78 -6.35 0) (length 5.08) (name "GND" (effects (font (size 1.016 1.016)) )) (number "3" (effects (font (size 1.016 1.016)) )))
+				(pin output line (at 17.78 5.08 180) (length 5.08) (name "CLK_P" (effects (font (size 1.016 1.016)) )) (number "4" (effects (font (size 1.016 1.016)) )))
+				(pin output line (at 17.78 1.27 180) (length 5.08) (name "CLK_N" (effects (font (size 1.016 1.016)) )) (number "5" (effects (font (size 1.016 1.016)) )))
+				(pin power_in line (at -17.78 5.08 0) (length 5.08) (name "VDD" (effects (font (size 1.016 1.016)) )) (number "6" (effects (font (size 1.016 1.016)) )))
+			)
+		)
+		(symbol "Device:C"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C"
+				(at 0.635 -2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Unpolarized capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "C_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "C_0_1"
+				(polyline
+					(pts
+						(xy -2.032 0.762) (xy 2.032 0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -2.032 -0.762) (xy 2.032 -0.762)
+					)
+					(stroke
+						(width 0.508)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "C_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "Device:R"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "R"
+				(at 2.032 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "R"
+				(at 0 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at -1.778 0 90)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "R res resistor"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "R_*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "R_0_1"
+				(rectangle
+					(start -1.016 -2.54)
+					(end 1.016 2.54)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "R_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 1.27)
+					(name "~"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+	)
+	(text "Standalone SERDES clock" (at 63.50 35.56 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f4779674-5d00-490d-97af-01476329c6fc"))
+	(symbol (lib_id "ice4pi:AK5DAF1-100.0000T2") (at 111.76 55.88 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "dd3784ca-fda7-4e57-8d72-2a7a5453062f")
+		(property "Reference" "X301" (at 111.76 41.91 0) (effects (font (size 1.016 1.016)) ))
+		(property "Value" "AK5DAF1-100.0000T2" (at 111.76 44.45 0) (effects (font (size 1.016 1.016)) ))
+		(property "Footprint" "Oscillator:Oscillator_SMD_IDT_JS6-6_5.0x3.2mm_P1.27mm" (at 111.76 55.88 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "https://abracon.com/datasheets/AK5.pdf" (at 111.76 55.88 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(pin "1" (uuid "79cb1f99-ef35-440b-886c-202263d24402"))
+		(pin "2" (uuid "09c13c17-19ae-4f81-af76-da496f0d278e"))
+		(pin "3" (uuid "208e21fa-f09c-443f-9dd7-3989842864a3"))
+		(pin "4" (uuid "7d42ab99-c22d-4613-babc-50c23d9f4481"))
+		(pin "5" (uuid "c54db14d-baa1-4073-b843-bd9bff820771"))
+		(pin "6" (uuid "777dd1d3-7fab-4332-929c-339bb2d784eb"))
+		(instances (project "ice4pi" (path "/2477154e-6f87-4736-ab79-6a2fe7ca5080/71fa7ddf-c1f6-45af-91f0-e530b96329cb" (reference "X301") (unit 1))))
+	)
+	(wire (pts (xy 81.28 50.80) (xy 93.98 50.80)) (stroke (width 0) (type default)) (uuid "0e6401de-8aea-452f-b31b-2a27288acdef"))
+	(label "CLOCK_3V3" (at 81.28 50.80 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "da83c2c5-01df-4ead-b0ee-9b02758809cb"))
+	(wire (pts (xy 81.28 54.61) (xy 93.98 54.61)) (stroke (width 0) (type default)) (uuid "6a716416-04f6-43e1-815a-92bbe253d700"))
+	(label "CLOCK_3V3" (at 81.28 54.61 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6eead091-cd59-4466-a282-1d83b2376c34"))
+	(no_connect (at 93.98 58.42) (uuid "d0741e7d-02af-4db3-aa13-b62886a317ca"))
+	(wire (pts (xy 81.28 62.23) (xy 93.98 62.23)) (stroke (width 0) (type default)) (uuid "5f34e096-826c-4293-a9d9-ce6003e2bb27"))
+	(global_label "GND" (shape passive) (at 81.28 62.23 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "9759a8b6-5018-43e6-94bc-1efca78d953b"))
+	(wire (pts (xy 129.54 50.80) (xy 149.86 50.80)) (stroke (width 0) (type default)) (uuid "8c029c41-8fa8-45e8-9a72-31aecb62779f"))
+	(global_label "SERDES_REFCLK_P" (shape output) (at 149.86 50.80 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "a03e9712-c176-440b-8096-3fd8d98227d0"))
+	(wire (pts (xy 129.54 54.61) (xy 149.86 54.61)) (stroke (width 0) (type default)) (uuid "c86978b8-f4a7-4920-ab6b-19cc358266da"))
+	(global_label "SERDES_REFCLK_N" (shape output) (at 149.86 54.61 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fbe2024a-89bb-4595-ac32-a5397b5d8d00"))
+	(symbol (lib_id "Device:R") (at 184.15 82.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "fa9ecdd5-c88e-47f6-a3ed-5619ece40f03")
+		(property "Reference" "R305" (at 184.15 73.66 0) (effects (font (size 1.016 1.016)) ))
+		(property "Value" "100" (at 184.15 76.20 0) (effects (font (size 1.016 1.016)) ))
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric" (at 184.15 82.55 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "" (at 184.15 82.55 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(pin "1" (uuid "6d7e52fa-ed81-4f4a-9f2e-d2c68de0e2c2"))
+		(pin "2" (uuid "4610a5a7-8fdf-4022-b9c6-39dbcbcc8056"))
+		(instances (project "ice4pi" (path "/2477154e-6f87-4736-ab79-6a2fe7ca5080/71fa7ddf-c1f6-45af-91f0-e530b96329cb" (reference "R305") (unit 1))))
+	)
+	(wire (pts (xy 171.45 78.74) (xy 184.15 78.74)) (stroke (width 0) (type default)) (uuid "37871fd3-80f8-4f9f-83ee-900d9c826b3d"))
+	(global_label "SERDES_REFCLK_P" (shape passive) (at 171.45 78.74 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "053b2e68-88c4-4809-87cd-5387d6ce9820"))
+	(wire (pts (xy 171.45 86.36) (xy 184.15 86.36)) (stroke (width 0) (type default)) (uuid "c024a3e8-9fbf-4cef-b1bd-f3412a0014c6"))
+	(global_label "SERDES_REFCLK_N" (shape passive) (at 171.45 86.36 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "34b08048-c100-45ae-8f3d-7ac8241e10ec"))
+	(text "Place R305 at U1 T12/T13." (at 161.29 97.79 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "3a356b1a-115c-4339-b579-2bdbfd66cedb"))
+	(symbol (lib_id "Device:C") (at 106.68 82.55 0) (unit 1) (in_bom yes) (on_board yes) (dnp no) (uuid "5a4f6c00-34e9-4219-b886-045a0daca20e")
+		(property "Reference" "C303" (at 106.68 73.66 0) (effects (font (size 1.016 1.016)) ))
+		(property "Value" "100n" (at 106.68 76.20 0) (effects (font (size 1.016 1.016)) ))
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric" (at 106.68 82.55 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(property "Datasheet" "" (at 106.68 82.55 0) (effects (font (size 1.016 1.016)) (hide yes)))
+		(pin "1" (uuid "d2fbd9bd-8016-4d0a-bc3a-a1c98d46cabf"))
+		(pin "2" (uuid "84262b00-ba33-41ec-9944-dcb4115fd922"))
+		(instances (project "ice4pi" (path "/2477154e-6f87-4736-ab79-6a2fe7ca5080/71fa7ddf-c1f6-45af-91f0-e530b96329cb" (reference "C303") (unit 1))))
+	)
+	(wire (pts (xy 93.98 78.74) (xy 106.68 78.74)) (stroke (width 0) (type default)) (uuid "d271245e-aac8-4e6b-b63c-193cc861b7c5"))
+	(label "CLOCK_3V3" (at 93.98 78.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dbaabd24-bb6c-4160-b448-d51f7f8ff7e8"))
+	(wire (pts (xy 93.98 86.36) (xy 106.68 86.36)) (stroke (width 0) (type default)) (uuid "2d649ccd-5dd1-457e-84ea-9441acdeb9df"))
+	(global_label "GND" (shape passive) (at 93.98 86.36 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "e1ae71a6-5a7c-43a6-a5ff-3d2340297303"))
+	(text "Place C303 at X301." (at 81.28 97.79 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "e9e7a8b1-32c7-43d1-bb44-10d3ea94aff5"))
+	(hierarchical_label "CLOCK_3V3" (shape input) (at 81.28 111.76 180) (effects (font (size 1.27 1.27)) (justify right)) (uuid "7bd4e7a6-6212-4d17-a9f8-135c7b040e73"))
+	(wire (pts (xy 81.28 111.76) (xy 101.60 111.76)) (stroke (width 0) (type default)) (uuid "6a25f363-5ac3-4ad4-8676-65a84d23d56b"))
+	(label "CLOCK_3V3" (at 101.60 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "df900957-3909-4547-aec5-9c55ae163fce"))
+	(text "The onboard 100 MHz LVDS reference feeds both GateMate SERDES channels." (at 63.50 125.73 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "f4eac068-23c1-4b93-a230-b38e2f78d47a"))
+	(text "Use the mux sheet for Raspberry Pi PCIe common-clock operation." (at 63.50 132.08 0) (effects (font (size 1.27 1.27)) (justify left)) (uuid "fa1a48d3-4ba1-4714-bbfa-1ec388982d78"))
+)
