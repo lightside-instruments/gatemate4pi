@@ -1,3 +1,9 @@
+sfp4pi-gatemate (0.3-1-1) trixie
+
+  * Added jlcpcb production files, removed stall PICe connector from bom.csv
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Mon, 14 Dec 2026 12:34:01 +0100
+
 sfp4pi-gatemate (0.3-1) trixie
 
   * Start the sfp4pi-gatemate project from the gatemate4pi 0.3 design.

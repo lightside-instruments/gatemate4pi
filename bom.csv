@@ -42,7 +42,6 @@
 "C205;C206","2","","Capacitor_Tantalum_SMD:CP_EIA-3528-21_Kemet-B","22uF 16V","20%","16V","","","F931C226MBAAJ6"
 "D201","1","","LED_SMD:LED_0402_1005Metric","ADM_LED","","","","",""
 "D202","1","","LED_SMD:LED_0402_1005Metric","ALARM_LED","","","","","APHHS1005LQBC/D-V"
-"J4","1","","Connector_FFC-FPC:Hirose_FH12-16S-0.5SH_1x16-1MP_P0.50mm_Horizontal","FH12-16S-0.5SH(55)","","","","","FH12-16S-0.5SH(55)"
 "J200","1","","ice4pi:molex-sfp-plus-747540-101","SFP+ receptacle","","","","","1888247-1"
 "J200_CAGE","1","Consigned JLCPCB part","ice4pi:molex-sfp-plus-747540-101","SFP+ cage","","","","","XW-4008-11-83"
 "L201;L202","2","","Inductor_SMD:L_1210_3225Metric","4.7uH","","","","","CM322522-4R7JL"
