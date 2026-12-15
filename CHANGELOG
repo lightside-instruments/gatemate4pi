@@ -1,3 +1,9 @@
+sfp4pi-gatemate (0.3-1-2) trixie
+
+  * Updated with BOM of actual order with components in stock
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Tue, 15 Dec 2026 22:19:20 +0100
+
 sfp4pi-gatemate (0.3-1-1) trixie
 
   * Added jlcpcb production files, removed stall PICe connector from bom.csv
